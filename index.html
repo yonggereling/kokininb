@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StreamHub</title>
+
+<meta name="description" content="Fast and secure video streaming">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#101418;
+    font-family:Arial,sans-serif;
+    color:#fff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,
+    rgba(96,165,250,.08),
+    transparent 45%),
+    radial-gradient(circle at bottom,
+    rgba(148,163,184,.06),
+    transparent 45%);
+    z-index:-1;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    backdrop-filter:blur(12px);
+}
+
+.logo{
+    font-size:36px;
+    font-weight:700;
+    color:#f1f5f9;
+    margin-bottom:18px;
+    letter-spacing:.5px;
+}
+
+.desc{
+    font-size:15px;
+    color:#cbd5e1;
+    line-height:1.7;
+    margin-bottom:28px;
+}
+
+.btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    height:56px;
+    margin-bottom:14px;
+    text-decoration:none;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    border-radius:12px;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    filter:brightness(1.05);
+}
+
+.btn-primary{
+    background:#3b82f6;
+    box-shadow:0 8px 20px rgba(59,130,246,.20);
+}
+
+.btn-secondary{
+    background:#475569;
+    box-shadow:0 8px 20px rgba(71,85,105,.20);
+}
+
+.btn-third{
+    background:#64748b;
+    box-shadow:0 8px 20px rgba(100,116,139,.20);
+}
+
+.footer{
+    margin-top:18px;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+StreamHub
+</div>
+
+<div class="desc">
+Your video is ready to watch. If one server is unavailable, simply choose another option below.
+</div>
+
+<a class="btn btn-primary"
+href="https://inikokokdad.github.io/RDRtt/"
+target="_blank">
+▶ Watch Video
+</a>
+
+<a class="btn btn-secondary"
+href="https://inikokokdad.github.io/RDRtt/"
+target="_blank">
+📺 🔥 Video Link 2
+</a>
+
+<a class="btn btn-secondary"
+href="https://aminaha21.github.io/dgsdgsdgs/"
+target="_blank">
+⚡ 💎 Video Link 3
+</a>
+
+<a class="btn btn-third"
+href="https://inikokokdad.github.io/RDRtt/"
+target="_blank">
+🎬 Video Link 4
+</a>
+
+<div class="footer">
+Powered by StreamHub CDN
+</div>
+
+</div>
+
+</body>
+</html>
